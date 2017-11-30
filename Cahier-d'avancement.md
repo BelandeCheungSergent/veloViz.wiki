@@ -1,6 +1,6 @@
 # November 13th
 Team started to brainstorm ideas on themes related to mobility which were then placed into a list on which team members could vote. Ensuring data availability would be a criteria to determine whether or not to go ahead with an idea.
-![Screenshot Slack List of ideas](https://github.com/BelandeCheungSergent/veloViz/raw/master/rendu/Screen%20Shot%202017-11-30%20at%2000.34.42.png)
+![Screenshot Slack List of ideas](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/Screen%20Shot%202017-11-30%20at%2000.34.42.png?raw=true)
 
 # November 16th
 Team continues verifying the available data for suggested themes and starts to eliminate some. 
@@ -69,13 +69,13 @@ After some research, we decided to meet Professeur Luc Merchez in order to have 
 Later, we recorded the following three ideas on individual design sheets: 
 
 Accidentology on bikes in Lyon using a map of Lyon and a heatmap
-![Accidentology on bikes in Lyon Heatmap](https://lh3.google.com/u/0/d/1PYPrEx6eYn_5clDRKk5nFwjEln4zDFY4=w2666-h1924-iv4)
+![Accidentology on bikes in Lyon Heatmap](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/DS2-Projet-Accidentology-Bikes-Lyon.jpg?raw=true)
 
 Vélo’v and bike terminals unavailability patterns using a chord diagram
-![Vélo'v and bike terminals unavailability pattern chord diagram](https://lh3.google.com/u/0/d/1KdY9uDnu7WRF_VDRnuRQrEPcmJ5DbiKO=w2666-h1924-iv5)
+![Vélo'v and bike terminals unavailability pattern chord diagram](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/DS2-Projet-Velov-Unavailability-Pattern.JPG?raw=true)
 
 Vélo’v subscriber's profile compared to displacement patterns (neighbourhood) using an interactive map
-![Vélo’v subscriber's profile compared to displacement patterns (neighbourhood) interactive map](https://lh3.google.com/u/0/d/1HS0x1bAiYB7Ae_QRaoglucjtDIIllyvh=w2666-h1924-iv3)
+![Vélo’v subscriber's profile compared to displacement patterns (neighbourhood) interactive map](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/Figure-3.JPG?raw=true)
 
 # November 23rd
 Romain’s advice
@@ -87,7 +87,7 @@ beaucoup de trafic ⇒ beaucoup d’accidents		ATTENDU
 pas beaucoup de trafic ⇒ beaucoup d’accidents		INATTENDU
 
 [Parallel coordinates](https://bl.ocks.org/jasondavies/1341281) sur le site de D3
-![Parallel coordinates D3 example](https://lh3.googleusercontent.com/KR83V9qkhVB6NVngKTIlkksYisUoo7qhAF6cwbHoZBnRZz_Rdp820aLOPIEnLiO7zzwLtPecvlj13KwT0acb28jmhF8eAAFfLAXtoM2ge0LVLMYTlrNGdagGiRMS08BcifMADIZU99T5TVd6T5Hgtd1HO-zV46P-SPkM6JlaHHZyGIW27WhVIz-TsBQyjh3NxI2GusMAJPgTapc_WuujIxoOGyR5KYkyyiX_ZnkAn7LOBnAQISDhfpcQksFBfsJEw8fbw8vbrF1YkHt-vv4WeM4i_f5p4MZry5xZsCWrBV3YN-oaLw80YyiCXqZldMfwAP-2inGBwLfFaDRj4HRavFFOeolgnRqjp6lGbIgBkUpebJ4OLDLMnez5Qh3ulMQuJlj9Nq6E199hmJ8nMT0beECWLwG1RbrpwnYCtd3jZJEgJ2lZiDRZpSfl0LVE00ly0-CTQ_0GZvfg_2EFmn02vA30NWXK0MKcUVgHktn9z-1OtsCXRtFPdKRqAmNKViUBrpvmyYnOfGbEIa4h_augNZY394qn97w6A23zf1iV3RpWVgq59xoDutNoSVE7PLnk=w640-h400-k)
+![Parallel coordinates D3 example](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/Parallel%20Coordinates.png?raw=true)
 _Select several forks on different criteria—a way to explore multiple factors of accident, for example._
 
 # November 27th
