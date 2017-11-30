@@ -136,4 +136,4 @@ Finalised [_rendu intermédiaire_ PDF](https://github.com/BelandeCheungSergent/v
 Set up [GitHub Page](https://belandecheungsergent.github.io/veloViz/).
 
 # November 30th
-Moved [old _Cahier d'avancement_ on Google Docs](https://docs.google.com/document/d/1XCj9UWjmptTKuGIkhjX9ELq7Z2EK4RRW4XugcRALKwE/edit?usp=sharing) to this Wiki.
+Moved [_Cahier d'avancement_ on Google Docs](https://docs.google.com/document/d/1XCj9UWjmptTKuGIkhjX9ELq7Z2EK4RRW4XugcRALKwE/edit?usp=sharing) to this Wiki.
