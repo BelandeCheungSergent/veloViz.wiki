@@ -1,4 +1,4 @@
-``````# November 13th
+# November 13th
 Team started to brainstorm ideas on themes related to mobility which were then placed into a list on which team members could vote. Ensuring data availability would be a criteria to determine whether or not to go ahead with an idea.
 ![Screenshot Slack List of ideas](https://github.com/BelandeCheungSergent/veloViz/raw/master/rendu/Screen%20Shot%202017-11-30%20at%2000.34.42.png)
 
