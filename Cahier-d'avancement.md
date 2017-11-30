@@ -69,13 +69,13 @@ After some research, we decided to meet Professeur Luc Merchez in order to have 
 Later, we recorded the following three ideas on individual design sheets: 
 
 Accidentology on bikes in Lyon using a map of Lyon and a heatmap
-![Accidentology on bikes in Lyon Heatmap](https://lh3.google.com/u/0/d/1PYPrEx6eYn_5clDRKk5nFwjEln4zDFY4=w2614-h1924-iv4)
+![Accidentology on bikes in Lyon Heatmap](https://lh3.google.com/u/0/d/1PYPrEx6eYn_5clDRKk5nFwjEln4zDFY4=w2666-h1924-iv4)
 
 Vélo’v and bike terminals unavailability patterns using a chord diagram
-![Vélo'v and bike terminals unavailability pattern chord diagram](https://lh3.google.com/u/0/d/1KdY9uDnu7WRF_VDRnuRQrEPcmJ5DbiKO=w2614-h1924-iv5)
+![Vélo'v and bike terminals unavailability pattern chord diagram](https://lh3.google.com/u/0/d/1KdY9uDnu7WRF_VDRnuRQrEPcmJ5DbiKO=w2666-h1924-iv5)
 
 Vélo’v subscriber's profile compared to displacement patterns (neighbourhood) using an interactive map
-![Vélo’v subscriber's profile compared to displacement patterns (neighbourhood) interactive map](https://lh3.google.com/u/0/d/1HS0x1bAiYB7Ae_QRaoglucjtDIIllyvh=w2614-h1924-iv3)
+![Vélo’v subscriber's profile compared to displacement patterns (neighbourhood) interactive map](https://lh3.google.com/u/0/d/1HS0x1bAiYB7Ae_QRaoglucjtDIIllyvh=w2666-h1924-iv3)
 
 # November 23rd
 Romain’s advice
