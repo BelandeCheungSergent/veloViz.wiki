@@ -1,4 +1,4 @@
-# November 13th
+``````# November 13th
 Team started to brainstorm ideas on themes related to mobility which were then placed into a list on which team members could vote. Ensuring data availability would be a criteria to determine whether or not to go ahead with an idea.
 ![Screenshot Slack List of ideas](https://github.com/BelandeCheungSergent/veloViz/raw/master/rendu/Screen%20Shot%202017-11-30%20at%2000.34.42.png)
 
@@ -121,14 +121,18 @@ Added hashtags for content organisation for rendu intermédiaire
 [Ébauche du rendu intermédiaire](https://docs.google.com/document/d/1h21kqIRktaEwAPq4UiFREH6QMNBX2r7Bkw_ho7T7iwg/edit?usp=sharing)
 
 Centralised references. [[See HLS document](https://docs.google.com/document/d/1qO2233YnDSNKO6_aDqlcHWiQdEKzlUuCtB5xVyyOrIM/edit?usp=drive_web)]
+
 [GitHub repository veloViz](https://github.com/BelandeCheungSergent/veloViz) was set.
+
 Adopted TVCG format to the Google Docs [Ébauche du rendu intermédiaire](https://docs.google.com/document/d/1h21kqIRktaEwAPq4UiFREH6QMNBX2r7Bkw_ho7T7iwg/edit?usp=sharing).
 
 # November 29th
 Received JCDeceaux data set.
+
 Dived into the data (limiting to _mov_longue_duree.csv_) and created an [explanation sheet](https://docs.google.com/document/d/1rT8tWqA8kBO_hMeG2nbp2nPJsp12i5OnmLKTf5ZkqQY/edit?usp=sharing).
 
 Finalised [_rendu intermédiaire_ PDF](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Rendu-Intermediaire-VeloViz.pdf).
+
 Set up [GitHub Page](https://belandecheungsergent.github.io/veloViz/).
 
 # November 30th
