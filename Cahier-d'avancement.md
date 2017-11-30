@@ -131,6 +131,8 @@ Received JCDeceaux data set.
 
 Dived into the data (limiting to _mov_longue_duree.csv_) and created an [explanation sheet](https://docs.google.com/document/d/1rT8tWqA8kBO_hMeG2nbp2nPJsp12i5OnmLKTf5ZkqQY/edit?usp=sharing).
 
+Created mock-ups using Balsamiq and discussed [possible improvements](https://docs.google.com/document/d/1E1nsn8uSXb6Wsd8MOmgKPnmDD3VgKdHV9mU7AMK-Drk/edit?usp=sharing).
+
 Finalised [_rendu intermédiaire_ PDF](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Rendu-Intermediaire-VeloViz.pdf).
 
 Set up [GitHub Page](https://belandecheungsergent.github.io/veloViz/).
