@@ -163,8 +163,9 @@ Station locations and tooltip  added on the leaflet map
 then transformation into dots for better readability
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/dots%20on%20a%20map%20-%20Velo'v%20-%20v6%20-%20Bl.ock%20Builder.png)
 Forked an existing world map on Blockbuilder and changed the coordinates so the view is set on the Lyon area. Using the geojson file containing the list of stations, markers were appended to the map.
-https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers.png
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers.png)
 after update
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers.png)
 https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers%20update.png
 Black and white background much lighter
 We opted for the last one as the colors would for journeys between each station would stand out better. 
@@ -174,7 +175,7 @@ A tooltip consisting of a white rectangular box was initially added. It was chan
 
 
 The information box in Eric Frigot’s datavisualisation of the metro in Paris
-https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/EricFrigotMetro.png
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/EricFrigotMetro.png)
 The information box in our datavisualisation.
 
 
@@ -186,7 +187,7 @@ Work on a way to parse/read the lines of the trip file in order to display it as
 Work hypothesis :
 Use of a biaxial combination count file in the trip CSV (in order do make it lighter and faster to load than the original json file).
 In row (start) and colums(arrival)station IDs and the cells the vectorised count: 
-![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
+![])
 
 # January 7
 Work on the code to get the origin and destination points for each trip in the journey file, then drawing an arc between them.
