@@ -145,8 +145,9 @@ Discussion with tutor of our goals and presentation of the datatset its structur
 We plan to follow this layer configuration on our data viz :
 
 1) Map Open streetmap tiles using the leaflet.JS Libary 
-2) Display of velov stations on the previous map and information (location coordinates, station number, number of slots, commune) on hovering. 
-3) Lines linking the stations to underline trips patterns (in/out) when selecting a station(with a line witdh proportional to the amount of traffic).
+2) Display of velov stations on the previous map.
+3) Display of information (location coordinates, station number, number of slots, commune) on hovering. 
+4) Lines linking the stations to underline trips patterns (in/out) when selecting a station(with a line witdh proportional to the amount of traffic).
 
 # December 22 
 Transformation of the  journeys/trips .csv file into a GeoJSON file to be parsed. (CSV file in WGS84 format) to GeoJSON file thanks to Qgis).
@@ -171,7 +172,7 @@ In row (start) and colums(arrival)station IDs and the cells the vectorised count
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
 
 # January 7
-Work on the code to get the origin and destination points for each trip in the  rips file, then drawing an arc between them.
+Work on the code to get the origin and destination points for each trip in the journey file, then drawing an arc between them.
 
 # January 8 & 9 & 10 
-Implémentation of datavisualisation fixes and final commit 
+Implementation of datavisualisation, some fixes and final commit 
