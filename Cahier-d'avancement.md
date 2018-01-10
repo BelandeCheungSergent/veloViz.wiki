@@ -162,9 +162,10 @@ then transformation into dots for better readability
 
 # January 5 
 Work on a way to parse/read the lines of the trip file in order to display it as a line between 2 stations. 
+(origin station to destination station)
 
 # January 6
-work hypothesis :
+Work hypothesis :
 Use of a biaxial combination count file in the trip CSV (in order do make it lighter and faster to load than the original json file).
 In row (start) and colums(arrival)station IDs and the cells the vectorised count: 
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
