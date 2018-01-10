@@ -154,12 +154,29 @@ Transformation of the  journeys/trips .csv file into a GeoJSON file to be parsed
 
 # December 23
 Lyon leaflet map tile implementation done.
+Used Open Street map as background map and attempted to parse the fields in the Geojson file to load them as variable and transform them into markers for each station.
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/OSM.png)
 
 # January 4 
 
 Station locations and tooltip  added on the leaflet map
 then transformation into dots for better readability
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/dots%20on%20a%20map%20-%20Velo'v%20-%20v6%20-%20Bl.ock%20Builder.png)
+Forked an existing world map on Blockbuilder and changed the coordinates so the view is set on the Lyon area. Using the geojson file containing the list of stations, markers were appended to the map.
+https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers.png
+after update
+https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers%20update.png
+Black and white background much lighter
+We opted for the last one as the colors would for journeys between each station would stand out better. 
+
+**Popup**
+A tooltip consisting of a white rectangular box was initially added. It was changed for a black box in the upper right corner based on Eric Frigot’s datavisualisation of the Parisian metro. The box displays the station’s Id number, the number of bike stands, the name of the station and the area where it is located.
+
+
+The information box in Eric Frigot’s datavisualisation of the metro in Paris
+https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/EricFrigotMetro.png
+The information box in our datavisualisation.
+
 
 # January 5 
 Work on a way to parse/read the lines of the trip file in order to display it as a line between 2 stations. 
