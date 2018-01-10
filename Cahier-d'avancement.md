@@ -146,7 +146,7 @@ We plan to follow this layer configuration on our data viz :
 
 1) Map Open streetmap tiles using the leaflet.JS Libary 
 2) Display of velov stations on the previous map and information (location coordinates, station number, number of slots, commune) on hovering. 
-3) draw lines linking the stations to underline trips patterns ( in/out) when selecting a station. (with a line witdh proportional to the amount of traffic)
+3) Lines linking the stations to underline trips patterns (in/out) when selecting a station(with a line witdh proportional to the amount of traffic).
 
 # December 22 
 Transformation of the  journeys/trips .csv file into a GeoJSON file to be parsed. (CSV file in WGS84 format) to GeoJSON file thanks to Qgis).
