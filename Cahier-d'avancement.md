@@ -152,7 +152,7 @@ We plan to follow this layer configuration on our data viz :
 Transformation of the  journeys/trips .csv file into a GeoJSON file to be parsed. (CSV file in WGS84 format) to GeoJSON file thanks to Qgis).
 
 # December 23
-Lyon leaflet map implementation 
+Lyon leaflet map tile implementation done.
 
 # January 4 
 
