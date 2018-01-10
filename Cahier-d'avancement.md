@@ -173,5 +173,5 @@ In row (start) and colums(arrival)station IDs and the cells the vectorised count
 # January 7
 Work on the code to get the origin and destination points for each trip in the  rips file, then drawing an arc between them.
 
-# January 8  
-
+# January 8 & 9 & 10 
+Implémentation of datavisualisation fixes and final commit 
