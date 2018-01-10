@@ -159,16 +159,25 @@ Used Open Street map as background map and attempted to parse the fields in the 
 
 # January 4 
 
-Station locations and tooltip  added on the leaflet map
-then transformation into dots for better readability
-![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/dots%20on%20a%20map%20-%20Velo'v%20-%20v6%20-%20Bl.ock%20Builder.png)
-Forked an existing world map on Blockbuilder and changed the coordinates so the view is set on the Lyon area. Using the geojson file containing the list of stations, markers were appended to the map.
+Station locations and tooltip  added on the leaflet map then transformation into dots for better readability.
+
+Forked an existing [world map](https://bl.ocks.org/arimocro/68e902ee40a01dbdc2c7a23ff1ecfda9) on Blockbuilder and changed the coordinates so the view is set on the Lyon area. Using the geojson file containing the list of stations, markers were appended to the map.
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers.png)
-after update
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers%20update.png)
+After update to the lyon area.
+
+The many colors on this map could prevent the visualisation of the journeys between the bike stations so different background maps are tested: 
+* black and white 
+* black 
+* black and white much lighter
+
+
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/bleu%20et%20gris.png)
-Black and white background
-much lighter
+Map with a black and white background
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20bW.png)
+Black background 
+
+Black and white background much lighter
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20blue%20dots.png)
 We opted for the last one as the colors would for journeys between each station would stand out better. 
 
@@ -187,10 +196,10 @@ Work on a way to parse/read the lines of the trip file in order to display it as
 Work hypothesis :
 Use of a biaxial combination count file in the trip CSV (in order do make it lighter and faster to load than the original json file).
 In row (start) and colums(arrival)station IDs and the cells the vectorised count: 
-![])
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
 
 # January 7
 Work on the code to get the origin and destination points for each trip in the journey file, then drawing an arc between them.
 
 # January 8 & 9 & 10 
-Implementation of datavisualisation, some fixes and final commit 
+Implementation Attempt of datavisualisation, the line are not drawn  and impossible to complete the trips between stations
