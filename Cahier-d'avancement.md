@@ -152,6 +152,7 @@ Lyon leaflet map implementation
 # January 4 
 
 Station locations and tooltip  added on the leaflet map
-
+![markers](http://b.tile.openstreetmap.org/12/2101/1461.png)
+then transformation into dots for better readability
 
 
