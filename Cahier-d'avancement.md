@@ -139,3 +139,19 @@ Set up [GitHub Page](https://belandecheungsergent.github.io/veloViz/).
 
 # November 30th
 Moved [_Cahier d'avancement_ on Google Docs](https://docs.google.com/document/d/1XCj9UWjmptTKuGIkhjX9ELq7Z2EK4RRW4XugcRALKwE/edit?usp=sharing) to this Wiki.
+
+# December 07th 
+Discussion with tutor of our goals and presentation of the datatset its structure. technical discussion on the map (two hypothesis (Leaflet or d3). 
+
+# December 22 
+Transformation of the  journeys/trips .csv file into a GeoJSON file to be parsed. (CSV file in WGS84 format) to GeoJSON file thanks to Qgis).
+
+# December 23
+Lyon leaflet map implementation 
+
+# January 4 
+
+Station locations and tooltip  added on the leaflet map
+
+
+
