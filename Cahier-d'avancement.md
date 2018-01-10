@@ -160,4 +160,12 @@ Station locations and tooltip  added on the leaflet map
 then transformation into dots for better readability
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/dots%20on%20a%20map%20-%20Velo'v%20-%20v6%20-%20Bl.ock%20Builder.png)
 
+# January 5 
+Work on a way to parse/read the lines of the trip file in order to display it as a line between 2 stations. 
+
+# January 6
+work hypothesis :
+Use of a biaxial combination count file in the trip CSV (in order do make it lighter and faster to load than the original json file).
+In row (start) and colums(arrival)station IDs and the cells the vectorised count: 
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
 
