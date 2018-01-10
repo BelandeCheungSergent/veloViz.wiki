@@ -171,5 +171,7 @@ In row (start) and colums(arrival)station IDs and the cells the vectorised count
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
 
 # January 7
-Work on the code to get the origin and destination points for each trip in the file, then drawing an arc between them. 
+Work on the code to get the origin and destination points for each trip in the  rips file, then drawing an arc between them.
+
+# January 8  
 
