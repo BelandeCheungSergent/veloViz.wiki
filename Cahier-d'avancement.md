@@ -233,6 +233,6 @@ We later realise that the coordinates which we pull for journeys are not absolut
 
 The width of the turquoise lines varies directly and proportionally with the number of aggregated traffic in 2011.
 
-There is still a problem of resetting the layers when the mouse pointer is moved away from the selected station. When we apply a reset of layers on `mouseout`, the blue station dots become unreactive; The info box stops refreshing, too. We suspect that this is owing to a conflict between d3.js and leaflet.js. The advantage is that users can zoom in and pan around freely to further study the journeys.
+There is still a problem of resetting the layers when the mouse pointer is moved away from the selected station. When we apply a reset of layers on `mouseout`, the blue station dots become unreactive; The info box stops refreshing, too. We suspect that this is owing to a conflict between d3.js and leaflet.js. Users have to reload the page before being able to visualise data from another departure bike station. The advantage is that users can zoom in and pan around freely to further study the journeys.
 
 Under the time and resource constraint, we decided to submit this latest semi-stable version of our data visualisation, which shows the aggregated Vélo'v traffic in 2011 from a selected bike station and its information.
