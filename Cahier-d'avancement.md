@@ -63,7 +63,7 @@ Datasets involved : JCDecaux, api carto (with bike lanes/ shared lanes/ unsafe a
 
 #3 - What are the places people use bikes more often? What does that tell us about the way people commute in Lyon? 
 
-# November 22
+# November 22nd
 After some research, we decided to meet Professeur Luc Merchez in order to have some insights on his previous work on the ANR Project VEL'INNOV. He provided us information about the internship project of Dominique Pitt. This project was done in cooperation with JCDecaux who provided them user movement data. 
 
 Later, we recorded the following three ideas on individual design sheets: 
@@ -140,71 +140,63 @@ Set up [GitHub Page](https://belandecheungsergent.github.io/veloViz/).
 # November 30th
 Moved [_Cahier d'avancement_ on Google Docs](https://docs.google.com/document/d/1XCj9UWjmptTKuGIkhjX9ELq7Z2EK4RRW4XugcRALKwE/edit?usp=sharing) to this Wiki.
 
-# December 07th 
-Discussion with tutor of our goals and presentation of the datatset its structure. technical discussion on the map (two hypothesis (Leaflet or d3). 
-We plan to follow this layer configuration on our data viz :
+# December 7th 
+Discussion with tutor of our goals and presentation of the data set its structure. technical discussion on the map (two hypothesis (Leaflet or d3). 
+We plan to follow this layer configuration on our data visualisation :
 
-1) Map Open streetmap tiles using the leaflet.JS Libary 
-2) Display of velov stations on the previous map.
+1) Map OpenStreetMap tiles using the leaflet.js libary 
+2) Display of Vélo'v stations on the previous map.
 3) Display of information (location coordinates, station number, number of slots, commune) on hovering. 
-4) Lines linking the stations to underline trips patterns (in/out) when selecting a station(with a line witdh proportional to the amount of traffic).
+4) Lines linking the stations to underline trips patterns (in/out) when selecting a station(with a line width proportional to the amount of traffic).
 
-# December 7
 A lightened version of data file is created by dropping unnecessary columns (_mov_longue_dureeDropCleaned.csv_).
 The file size has been drastically reduced from 966 MB to 110 MB.
 
-# December 15
+# December 15th
 Transformation of the  journeys/trips .csv file into a GeoJSON file to be parsed. (CSV file in WGS84 format) to GeoJSON file thanks to Qgis).
 
-# December 23
+# December 23rd
 Lyon leaflet map tile implementation done.
-Used Open Street map as background map and attempted to parse the fields in the Geojson file to load them as variable and transform them into markers for each station.
+Used Open Street map as background map and attempted to parse the fields in the GeoJSON file to load them as variable and transform them into markers for each station.
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/OSM.png)
 
-# January 4 
+# January 4th
 Station locations and tooltip  added on the leaflet map then transformation into dots for better readability.
 
-Forked an existing [world map](https://bl.ocks.org/arimocro/68e902ee40a01dbdc2c7a23ff1ecfda9) on Blockbuilder and changed the coordinates so the view is set on the Lyon area. Using the geojson file containing the list of stations, markers were appended to the map.
+Forked an existing [world map](https://bl.ocks.org/arimocro/68e902ee40a01dbdc2c7a23ff1ecfda9) on Blockbuilder and changed the coordinates so the view is set on the Lyon area. Using the GeoJSON file containing the list of stations, markers were appended to the map.
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers.png)
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/markers%20update.png)
-After update to the lyon area.
+After update to the Lyon area.
 
-The many colors on this map could prevent the visualisation of the journeys between the bike stations so different background maps are tested: 
-* black and white 
-* black 
-* black and white much lighter
+As multicoloured maps could prevent the visualisation of the journeys between bike stations, background maps with different shades of monocolour are hence tested.
 
+**Greyscale map**
+![Greyscale map](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/bleu%20et%20gris.png)
 
-![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/bleu%20et%20gris.png)
+**Dark theme map**
+![Dark theme map](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20bW.png)
 
-**Map with a black and white background**
+**Contrasted black-and-white map**
+![Contrasted black-and-white map](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20blue%20dots.png)
 
-![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20bW.png)
-
-**Black background**
-
-![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20blue%20dots.png)
-
-**Black and white background much lighter**
-
-We opted for the last background as the colors for journeys between each station would stand out better. 
+We opted for the last background as the colours for journeys between each station would stand out better. 
 
 **Popup**
-A tooltip consisting of a white rectangular box was initially added. It was changed for a black box in the upper right corner based on Eric Frigot’s datavisualisation of the Parisian metro. The box displays the station’s Id number, the number of bike stands, the name of the station and the area where it is located.
+A tooltip consisting of a white rectangular box was initially added. It was changed for a black box in the upper right corner based on Eric Frigot’s data visualisation of the Parisian metro. The box displays the station’s Id number, the number of bike stands, the name of the station and the area where it is located.
 
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/EricFrigotMetro.png)
 
-**The information box in Eric Frigot’s datavisualisation of the metro in Paris**
+**The information box in Eric Frigot’s data visualisation of the metro in Paris**
 
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/dots%20on%20a%20map%20-%20Velo'v%20-%20v6%20-%20Bl.ock%20Builder.png)
 
-**The information box in our datavisualisation**
+**The information box in our data visualisation**
 
-# January 5 
+# January 5th
 Work on a way to parse/read the lines of the trip file in order to display it as a line between 2 stations. 
 (origin station to destination station)
 
-# January 6
+# January 6th
 **Problem**
 The lightened data file is still too heavy for JavaScript manipulation for data visualisation. It still contains around 4 million journey registered throughout the year of 2011. This freezes our computers when trying to fetch corresponding data values for visualisation.
   
@@ -224,14 +216,23 @@ We further transformed this file into JSON format as it would be more practical 
 
 ![Vectorised journey counts in JSON format](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/JSON-vectorised-journey-counts.png)
 
-# January 7
+# January 7th
 Work on the code to get the origin and destination points for each trip in the journey file, then drawing an arc between them.
 
-# January 8 & 9 & 10 
-Attempts of data visualisation. Lines cannot be drawn to show trips between stations. While we struggle to find solutions in d3.js and leaflet.js, we are still blocked in the available time.
+# January 8th, 9th & 10th 
+Attempts of data visualisation. Lines cannot be drawn to show trips between stations. While we struggle to find solutions in d3.js and leaflet.js, we manage to achieve data visualisation to a certain extent in the available time.
 
-When pulling geographical coordinates of registered Vélo'v stations, the loop does not work as we imagine it should. When trying to manually key in these coordinates, lines are successfully drawn, yet not on the Lyonnais or French but Somali territory. (We suspect incompatible geographical coordinate systems across our data files.) The interactive info box which dynamically shows information of hovered Vélo'v station stops working, too.
+At first, we succeed in creating 2 arrays. The first one associates geographical coordinates to Vélo'v stations. The other links departure and arrival Vélo'v stations of the journeys. However, when pulling geographical coordinates of registered Vélo'v stations, the loop does not work as we imagine it should. When trying to manually key in these coordinates, lines are successfully drawn, yet not on the Lyonnais or French but Somali territory. (We suspect incompatible geographical coordinate systems across our data files.) The interactive info box which dynamically shows information of hovered Vélo'v station stops working, too.
 
 ![Geographical coordinates problem in visualising journey paths](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/Visualised-Journey-in-Somalia.png)
 
-Under the time and resource constraint, we decided to submit the latest stable version of our data visualisation, which shows the Vélo'v station information in our dynamic, interactive info box.
+We later realise that the coordinates which we pull for journeys are not absolute coordinates, but relative coordinates to the centre of the loaded map. By resolving the layer conflict, we succeed in generating data visualisation of accumulated journeys in 2011 upon hovering over a selected Vélo'v station, while keeping the information about the selected Vélo'v station shown in the info box in the top right corner.
+
+![Vélo'v journeys visualised](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/Journeys-visualised.png)
+[Explore veloViz here](https://belandecheungsergent.github.io/veloViz/)
+
+The width of the turquoise lines varies directly and proportionally with the number of aggregated traffic in 2011.
+
+There is still a problem of resetting the layers when the mouse pointer is moved away from the selected station. When we apply a reset of layers on `mouseout`, the blue station dots become unreactive; The info box stops refreshing, too. We suspect that this is owing to a conflict between d3.js and leaflet.js. The advantage is that users can zoom in and pan around freely to further study the journeys.
+
+Under the time and resource constraint, we decided to submit this latest semi-stable version of our data visualisation, which shows the aggregated Vélo'v traffic in 2011 from a selected bike station and its information.
