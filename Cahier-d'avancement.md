@@ -176,20 +176,29 @@ The many colors on this map could prevent the visualisation of the journeys betw
 
 
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/bleu%20et%20gris.png)
-Map with a black and white background
-![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20bW.png)
-Black background 
 
-Black and white background much lighter
+**Map with a black and white background**
+
+![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20bW.png)
+
+**Black background**
+
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/map%20blue%20dots.png)
-We opted for the last one as the colors would for journeys between each station would stand out better. 
+
+**Black and white background much lighter**
+
+We opted for the last background as the colors for journeys between each station would stand out better. 
 
 **Popup**
 A tooltip consisting of a white rectangular box was initially added. It was changed for a black box in the upper right corner based on Eric Frigot’s datavisualisation of the Parisian metro. The box displays the station’s Id number, the number of bike stands, the name of the station and the area where it is located.
-The information box in Eric Frigot’s datavisualisation of the metro in Paris
+
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/EricFrigotMetro.png)
-The information box in our datavisualisation.
+
+**The information box in Eric Frigot’s datavisualisation of the metro in Paris**
+
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/dots%20on%20a%20map%20-%20Velo'v%20-%20v6%20-%20Bl.ock%20Builder.png)
+
+**The information box in our datavisualisation**
 
 # January 5 
 Work on a way to parse/read the lines of the trip file in order to display it as a line between 2 stations. 
@@ -200,7 +209,7 @@ Work on a way to parse/read the lines of the trip file in order to display it as
 The lightened data file is still too heavy for JavaScript manipulation for data visualisation. It still contains around 4 million journey registered throughout the year of 2011. This freezes our computers when trying to fetch corresponding data values for visualisation.
   
 **Solution Attempts**
-By treating the data set, a biaxial combination of journey counts is created in order do further lighten the burden of loading the data file and boosting the calculations. Journeys from each origin station to each destination station is vectorised (sum) and is shown below.
+By treating the data set, a biaxial combination of journey counts is created in order do further lighten the burden of loading the data file and boosting the calculations. Unfortunately, we had to drop the sociodemographic aspect of our data set. Journeys from each origin station to each destination station is then vectorised (sum) and is shown below.
 In row (departure) and columns (arrival) station IDs and the cells the vectorised count:
  
 ![Biaxial vectorised counts](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
