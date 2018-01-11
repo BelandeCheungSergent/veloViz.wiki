@@ -149,7 +149,11 @@ We plan to follow this layer configuration on our data viz :
 3) Display of information (location coordinates, station number, number of slots, commune) on hovering. 
 4) Lines linking the stations to underline trips patterns (in/out) when selecting a station(with a line witdh proportional to the amount of traffic).
 
-# December 22 
+# December 7
+A lightened version of data file is created by dropping unnecessary columns (_mov_longue_dureeDropCleaned.csv_).
+The file size has been drastically reduced from 966 MB to 110 MB.
+
+# December 15
 Transformation of the  journeys/trips .csv file into a GeoJSON file to be parsed. (CSV file in WGS84 format) to GeoJSON file thanks to Qgis).
 
 # December 23
@@ -158,7 +162,6 @@ Used Open Street map as background map and attempted to parse the fields in the 
 ![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/OSM.png)
 
 # January 4 
-
 Station locations and tooltip  added on the leaflet map then transformation into dots for better readability.
 
 Forked an existing [world map](https://bl.ocks.org/arimocro/68e902ee40a01dbdc2c7a23ff1ecfda9) on Blockbuilder and changed the coordinates so the view is set on the Lyon area. Using the geojson file containing the list of stations, markers were appended to the map.
@@ -193,13 +196,33 @@ Work on a way to parse/read the lines of the trip file in order to display it as
 (origin station to destination station)
 
 # January 6
-Work hypothesis :
-Use of a biaxial combination count file in the trip CSV (in order do make it lighter and faster to load than the original json file).
-In row (start) and colums(arrival)station IDs and the cells the vectorised count: 
-![](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
+**Problem**
+The lightened data file is still too heavy for JavaScript manipulation for data visualisation. It still contains around 4 million journey registered throughout the year of 2011. This freezes our computers when trying to fetch corresponding data values for visualisation.
+  
+**Solution Attempts**
+By treating the data set, a biaxial combination of journey counts is created in order do further lighten the burden of loading the data file and boosting the calculations. Journeys from each origin station to each destination station is vectorised (sum) and is shown below.
+In row (departure) and columns (arrival) station IDs and the cells the vectorised count:
+ 
+![Biaxial vectorised counts](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/BiaxialCountJourneys.png)
+
+The file size is drastically reduced around 2 MB.
+
+Yet, this format does not allow easy manipulation in code (owing to the horizontal list of arrival station IDs). The file has been once again transformed into a CSV file with 3 columns, showing all the counts of all combinations of departure and arrival stations through the one-year period.
+
+![Flattened vectorised counts](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/Flattened-vectorised-counts.png)
+
+We further transformed this file into JSON format as it would be more practical to link the item values to Vélo'v station information in _stations.csv_ via the prospective use of loops in JavaScript.
+
+![Vectorised journey counts in JSON format](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/JSON-vectorised-journey-counts.png)
 
 # January 7
 Work on the code to get the origin and destination points for each trip in the journey file, then drawing an arc between them.
 
 # January 8 & 9 & 10 
-Implementation Attempt of datavisualisation, the line are not drawn  and impossible to complete the trips between stations
+Attempts of data visualisation. Lines cannot be drawn to show trips between stations. While we struggle to find solutions in d3.js and leaflet.js, we are still blocked in the available time.
+
+When pulling geographical coordinates of registered Vélo'v stations, the loop does not work as we imagine it should. When trying to manually key in these coordinates, lines are successfully drawn, yet not on the Lyonnais or French but Somali territory. (We suspect incompatible geographical coordinate systems across our data files.) The interactive info box which dynamically shows information of hovered Vélo'v station stops working, too.
+
+![Geographical coordinates problem in visualising journey paths](https://github.com/BelandeCheungSergent/veloViz/blob/master/rendu/Cahier-Avancement-Screenshots/Visualised-Journey-in-Somalia.png)
+
+Under the time and resource constraint, we decided to submit the latest stable version of our data visualisation, which shows the Vélo'v station information in our dynamic, interactive info box.
